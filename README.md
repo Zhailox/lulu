@@ -1,3 +1,6 @@
+PLAY HER!!!
+https://tic80.com/dev/zhailox/lulu
+
 Arrow keys to move, Z to interact
 
 -----Honorable Mentions-----
