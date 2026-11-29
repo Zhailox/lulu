@@ -4,6 +4,7 @@ https://tic80.com/dev/zhailox/lulu
 Arrow keys to move, Z to interact
 
 -----Honorable Mentions-----
+
 Text box: This game uses the text box from Skeptim's cartridge
 Link: https://tic80.com/play?cart=3600
 
